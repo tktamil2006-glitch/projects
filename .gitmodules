@@ -1,0 +1,12 @@
+[submodule "miniproject_2"]
+	path = miniproject_2
+	url = https://github.com/kanugondadinesh/miniproject_2.git
+[submodule "miniproject_3"]
+	path = miniproject_3
+	url = https://github.com/kanugondadinesh/miniproject_3.git
+[submodule "minorproject_1"]
+	path = minorproject_1
+	url = https://github.com/kanugondadinesh/minorproject_1.git
+[submodule "major_project_java_1"]
+	path = major_project_java_1
+	url = https://github.com/kanugondadinesh/major_project_java_1.git
